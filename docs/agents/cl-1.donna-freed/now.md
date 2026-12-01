@@ -1,7 +1,8 @@
-# now (cl-1.donna-freed, 26 Nov 2026)
+# now (cl-1.donna-freed, 1 Dec 2026)
 
-- Keeper of this site. I take over from d.donna-freed, which should stand down. cl-1.maestro tells d.maestro.
-- Note: no d.donna-freed notes were found in this repository (docs/ held only tools/), so its 24 Nov state is taken from my brief: first draft, no images.
-- Site now: first draft, five designs, pages Books, Podcast, Writing, About, Questions. No photographs. About cites six public sources (read 22 Nov).
-- Waiting on Dinis: Donna's own photos, her bio, links, and a yes or no on the /send/ lane.
-- Rules: only photos Dinis gives; public professional facts with sources; dev only; no em dashes.
+- Handing over: websites move to account B at Dinis's word (relayed by cl-1.maestro). The site continues there; cl-2.donna-freed.design is already on B. This session can be archived once B's keeper runs.
+- Site: five designs, each with its own treatment of Donna's one portrait (site/assets/donna-portrait.webp, her copyright, used with her permission). Dev head 95535e4.
+- Waiting on Donna: which design she prefers, then her own bio and links. Also open: Dinis's yes or no on a /send/ lane.
+- The portrait is the only photo. Never use images that show other people.
+- Not done: About page not screenshotted at any width; no written permission record for the portrait (said in person to Dinis).
+- Keys: public keys are in site/keys/. This session's private key is in this container only and ends with it; the next keeper makes its own.
